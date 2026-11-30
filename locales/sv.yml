@@ -5,3 +5,38 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    settings:
+      links_position: "Observera att länkar som visas till vänster döljs automatiskt när du rullar på ämnessidor, så att det finns plats för rubriken"
+      custom_header_links:
+        description: Anpassade länkar som visas i sidhuvudet
+        schema:
+          properties:
+            text:
+              label: Text
+              description: Länktexten
+            title:
+              label: Titel
+              description: Länkens title-attribut
+            url:
+              label: URL
+              description: Länkens URL
+            view:
+              label: Enhet
+              description: |
+                vdm = dator och mobil
+                vdo = endast dator
+                vmo = endast mobil
+            target:
+              label: Mål
+              description: |
+                blank = öppnas i en ny flik
+                self = öppnas i samma flik
+            hide_on_scroll:
+              label: Dölj när du rullar
+              description: |
+                remove = döljer länken när rubriken visas på ämnessidor
+                keep = behåller länken synlig även när rubriken visas på ämnessidor
+            locale:
+              label: Språkvariant
+              description: Språkvarianten som styr när länken visas. Om fältet lämnas tomt visas länken oavsett språkvariant.
